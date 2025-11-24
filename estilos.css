@@ -1,0 +1,64 @@
+body{
+    background-image: url(img/cinema_background.jpg) ;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+h1{
+    font-size: 80px;
+    text-align: center;
+    color:#7F1734;
+    
+}
+
+h2{
+    text-align: center;
+}
+
+h3{
+    font-size: 25px;
+    text-align: center;
+}
+
+
+p{
+    font-size: 20px;
+    text-align: center;
+}
+
+input{
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.contenedor{
+    display: grid;
+    justify-content: center;
+    background-color: white;
+    width:800px;
+    margin: 0 auto;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 30px;
+    
+    
+}
+
+.contenedor_botones{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: center;
+    justify-items: center;
+    margin: 0 auto;
+      
+}
+
+
+
+button{
+    height: 60px;
+    width: 70px;
+    border: 1px solid #7F1734;
+    border-radius: 10px;
+    margin: 10px;
+      
+}
